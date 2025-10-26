@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LangGraph AI 助手演示</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 LangGraph AI 助手</h1>
+            <p>基于LangGraph构建的智能对话助手</p>
+        </header>
+
+        <main>
+            <div class="chat-container">
+                <div id="messages" class="messages">
+                    <div class="message system-message">
+                        <div class="message-content">
+                            <strong>系统:</strong> 欢迎使用LangGraph AI助手！您可以问我任何问题，比如天气、时间等。
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-container">
+                    <div class="input-group">
+                        <input 
+                            type="text" 
+                            id="messageInput" 
+                            placeholder="请输入您的问题..." 
+                            maxlength="500"
+                        >
+                        <button id="sendButton" class="send-button">
+                            <span class="button-text">发送</span>
+                            <span class="loading-spinner" style="display: none;">⏳</span>
+                        </button>
+                    </div>
+                    <div class="input-hint">
+                        按 Enter 键发送消息，Shift + Enter 换行
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-bar">
+                <div id="status" class="status">就绪</div>
+                <div class="connection-indicator">
+                    <span id="connectionStatus" class="status-dot"></span>
+                    <span id="connectionText">连接中...</span>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by <a href="https://langchain-ai.github.io/langgraphjs/" target="_blank">LangGraph</a> & <a href="https://www.anthropic.com/" target="_blank">Anthropic</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
